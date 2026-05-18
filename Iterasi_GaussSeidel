@@ -1,0 +1,29 @@
+📊 Metode Gauss-Seidel untuk SPL 6 Variabel
+Deskripsi
+Proyek ini berfokus pada penyelesaian Sistem Persamaan Linear (SPL) dengan 6 variabel menggunakan Metode Iteratif Gauss-Seidel hingga mencapai tingkat konvergensi tertentu.
+
+Sistem Persamaan
+Sistem terdiri dari 6 persamaan linear yang diselesaikan dengan bentuk iteratif, di mana setiap variabel diperbarui secara berurutan berdasarkan nilai terbaru dari variabel lain.
+
+Metode & Tools
+Metode Numerik: Gauss-Seidel
+Microsoft Excel
+Iterasi dan perhitungan error relatif
+Batas iterasi: 20
+
+Hasil
+Sistem berhasil diselesaikan secara numerik
+Solusi konvergen setelah beberapa iterasi
+Error relatif menurun hingga mencapai batas toleransi (0,01%–0,5%)
+
+Tujuan Proyek
+Memahami konsep metode iteratif pada SPL
+Menganalisis konvergensi metode Gauss-Seidel
+Mengimplementasikan penyelesaian SPL secara numerik
+Melatih perhitungan error relatif antar iterasi
+
+Insight
+Metode Gauss-Seidel sangat efektif untuk menyelesaikan sistem persamaan linear besar karena proses iteratifnya yang cepat menuju solusi konvergen dibanding metode langsung.
+
+Penutup
+Proyek ini merupakan latihan dalam metode numerik untuk memahami penyelesaian SPL menggunakan pendekatan iteratif secara praktis.
